@@ -1,0 +1,111 @@
+* {
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+img {
+    width: 100%;
+}
+main {
+    margin: auto;
+    max-width: 70%;
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-areas: "h h"
+    "n ar"
+    "f f";
+}
+header {
+    grid-area: h;
+    padding: 10px;
+    background-color: gray;
+}
+nav {
+    grid-area: n;
+    background-color: lightgrey;
+    width: fit fit-content;
+}
+article {
+    grid-area: ar;
+    background-color: rgb(236, 156, 156);
+    padding: 10px;
+}
+footer {
+    grid-area: f;
+}
+.tonka {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+nav li {
+    list-style-type: none;
+}
+a {
+    text-decoration: none;
+}
+p {
+    text-align: justify;
+}
+nav a {
+    font-size: 20px;
+    color: white;
+    padding: 3px;
+    display: block;
+}
+nav ul {
+    display: grid;
+    gap: 10px;
+}
+nav a:hover {
+    background-color: gray;
+}
+footer {
+    padding: 5px;
+    background-color: gray;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+}
+article li {
+    margin-left: 20px;
+}
+article ul {
+    padding: 10px;
+    border-bottom: 2px solid lightgrey;
+    border-top: 2px solid lightgrey;
+}
+article h1, h2 {
+    font-size: 24px;
+    padding: 5px;
+}
+article p {
+    margin: 20px 0px;
+    text-align: center;
+}
+.tonka_fia h1 {
+    text-align: center;
+    font-size: 20px;
+}
+.tonka_fia img {
+border-radius: 15px;
+border: 1px solid lightgrey;
+padding: 3px;
+}
+.tonka_fia a {
+    display: grid;
+    text-align: center;
+    color: black;
+}
+@media screen and (max-width:650px) {
+    main {
+        grid-template-columns: 1fr;
+        grid-template-areas: "h"
+        "n"
+        "ar"
+        "f";
+    }
+    .tonka {
+        grid-template-columns: 1fr;
+    }
+}
